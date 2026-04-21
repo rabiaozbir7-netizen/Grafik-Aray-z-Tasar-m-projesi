@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Samsun Üniversitesi - SİMES</title>
+    <style>
+        :root {
+            --samu-dark-blue: #001A72; /* Görseldeki lacivert tonu */
+            --white: #ffffff;
+            --black: #000000;
+            --gray-light: #f4f4f4;
+            --stepper-green: #89E1D4; /* Tamamlanan aşama rengi */
+            --stepper-gray: #D1D5DB; /* Bekleyen aşama rengi */
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* MacBook Konteyner */
+        .macbook-container {
+            width: 1280px;
+            height: 800px;
+            background-color: var(--white);
+            display: flex;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* --- SOL MENÜ (SIDEBAR) --- */
+        .sidebar {
+            width: 300px;
+            background-color: var(--samu-dark-blue);
+            color: var(--white);
+            padding: 30px 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .sidebar-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .menu-toggle-icon { width: 25px; cursor: pointer; }
+
+        .logo-circle {
+            width: 60px;
+            height: 60px;
+            background-color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .logo-circle img { width: 80%; }
+
+        .simes-title { font-size: 20px; font-weight: bold; letter-spacing: 1px; }
+
+        .nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            color: var(--white);
+        }
+
+        .nav-icon { width: 24px; height: 24px; object-fit: contain; }
+
+        .sidebar-divider {
+            height: 1px;
+            background-color: rgba(255,255,255,0.3);
+            margin: 10px 0;
+        }
+
+        /* --- SAĞ İÇERİK ALANI --- */
+        .main-wrapper {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Üst Mavi Bar */
+        .top-bar {
+            height: 80px;
+            background-color: var(--samu-dark-blue);
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 0 40px;
+        }
+
+        .back-btn-icon { width: 35px; cursor: pointer; }
+
+        /* Form ve Arama Alanı */
+        .content-body {
+            flex: 1;
+            display: flex;
+            padding: 40px;
+            gap: 40px;
+        }
+
+        /* Geri Bildirim Formu (Aşamalar) */
+        .feedback-section {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .section-title { font-size: 18px; font-weight: bold; margin-bottom: 10px; }
+
+        .step-card {
+            border: 1.5px solid var(--black);
+            border-radius: 20px;
+            padding: 15px 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .step-title { font-size: 13px; font-weight: bold; margin-bottom: 5px; }
+        .step-desc { font-size: 11px; color: #333; }
+
+        /* Stepper Çizgisi ve Noktalar */
+        .stepper-indicator {
+            position: absolute;
+            right: -30px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .step-dot {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: var(--stepper-gray);
+            border: 1px solid #999;
+        }
+
+        .step-dot.active { background-color: var(--stepper-green); }
+
+        /* Arama Paneli (Sağ Taraf) */
+        .search-panel {
+            flex: 1;
+            border-left: 1px solid #ddd;
+            padding-left: 40px;
+        }
+
+        .panel-label { font-size: 13px; font-weight: bold; margin-bottom: 20px; }
+
+        .search-box {
+            display: flex;
+            align-items: center;
+            border: 1px solid #333;
+            border-radius: 25px;
+            padding: 5px 5px 5px 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .search-input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-size: 12px;
+        }
+
+        .search-btn-red {
+            background-color: #E30613;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="macbook-container">
+    
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <img src="S.png" class="menu-toggle-icon">
+            <div class="logo-circle">
+                <img src="logo2.jpg" alt="Logo">
+            </div>
+            <div class="simes-title">SİMES</div>
+        </div>
+
+        <nav class="nav-links">
+            <div class="nav-item">Giriş Yap</div>
+            <a href="#" class="nav-item">
+                <img src="OK.png" class="nav-icon"> Geribildirim Gönder
+            </a>
+            <a href="#" class="nav-item">
+                <img src="POSTA.jpg" class="nav-icon"> Geribildirim Sorgula
+            </a>
+            
+            <div class="sidebar-divider"></div>
+            
+            <div class="nav-item">
+                <img src="S.png" class="nav-icon"> Kullanım Rehberi
+            </div>
+        </nav>
+    </aside>
+
+    <main class="main-wrapper">
+        <div class="top-bar">
+            <a href="anasayfa.html">
+                <img src="O.png" class="back-btn-icon">
+            </a>
+        </div>
+
+        <div class="content-body">
+            <div class="feedback-section">
+                <div class="section-title">Geri Bildirim Oluştur</div>
+
+                <div class="step-card">
+                    <div class="step-title">İlgili Birim</div>
+                    <div class="step-desc">Geribildirimde bulunmak istediğiniz birimi seçiniz.</div>
+                    <div class="stepper-indicator"><div class="step-dot active"></div></div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-title">Geribildirim Türünü Seçiniz</div>
+                    <div class="step-desc">Geribildiriminizin hangi türde olduğunu belirtiniz.</div>
+                    <div class="stepper-indicator"><div class="step-dot active"></div></div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-title">Kişisel Bilgiler</div>
+                    <div class="step-desc">Kişisel bilgilerinizi belirtiniz.</div>
+                    <div class="stepper-indicator"><div class="step-dot active"></div></div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-title">Geribildirim Detayları</div>
+                    <div class="step-desc">Geribildiriminizin detaylarını belirtiniz.</div>
+                    <div class="stepper-indicator"><div class="step-dot"></div></div>
+                </div>
+            </div>
+
+            <div class="search-panel">
+                <div class="panel-label">Geri bildirim bulunmak istediğiniz birimi giriniz</div>
+                <div class="search-box">
+                    <input type="text" class="search-input" placeholder="ARA...">
+                    <button class="search-btn-red">ARA 🔍</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</div>
+
+</body>
+</html>

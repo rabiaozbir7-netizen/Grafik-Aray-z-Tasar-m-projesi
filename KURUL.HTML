@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Samsun Üniversitesi - Organizasyon Şeması</title>
+    <style>
+        :root {
+            --samu-green: #00541A;
+            --white: #ffffff;
+            --black: #000000;
+            --border-gray: #999;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* MacBook Air Konteyner */
+        .macbook-container {
+            width: 1280px;
+            height: 900px;
+            background-color: var(--white);
+            display: flex;
+            flex-direction: column;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        /* --- HEADER --- */
+        .header-green {
+            background-color: var(--samu-green);
+            height: 160px;
+            display: flex;
+            align-items: center;
+            padding: 0 50px;
+            color: var(--white);
+            flex-shrink: 0;
+        }
+
+        .logo-circle {
+            width: 110px;
+            height: 110px;
+            background-color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-circle img {
+            width: 85%;
+        }
+
+        .header-title {
+            flex: 1;
+            text-align: center;
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .back-btn {
+            position: absolute;
+            right: 40px;
+            top: 40px;
+            width: 35px;
+            cursor: pointer;
+        }
+
+        /* --- ORGANİZASYON İÇERİĞİ --- */
+        .content-area {
+            padding: 40px 60px;
+        }
+
+        /* Grid Yapısı (3'lü Kolon) */
+        .org-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        /* Komisyon Kutuları */
+        .org-card {
+            border: 1.5px solid var(--border-gray);
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--white);
+            min-height: 150px;
+        }
+
+        .card-header {
+            background-color: var(--samu-green);
+            color: var(--white);
+            padding: 10px 15px;
+            font-size: 14px;
+            font-weight: bold;
+            text-align: center;
+            border-bottom: 1.5px solid var(--border-gray);
+        }
+
+        .card-body {
+            padding: 15px;
+            font-size: 11px;
+            line-height: 1.5;
+            color: #333;
+        }
+
+        .card-body ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .card-body li {
+            margin-bottom: 5px;
+            padding-left: 10px;
+            position: relative;
+        }
+
+        .card-body li::before {
+            content: "-";
+            position: absolute;
+            left: 0;
+        }
+    </style>
+</head>
+<body>
+
+<div class="macbook-container">
+    
+    <header class="header-green">
+        <div class="logo-circle">
+            <img src="logo1.webp" alt="Logo">
+        </div>
+        <div class="header-title">YAZILIM MÜHENDİSLİĞİ</div>
+        <a href="anasayfa.html" class="back-btn">
+            <img src="O.png" style="width: 100%;" alt="Geri Dön">
+        </a>
+    </header>
+
+    <main class="content-area">
+        <div class="org-grid">
+            
+            <div class="org-card">
+                <div class="card-header">Bölüm Başkanlığı</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Doç. Dr. Muammer TÜRKOĞLU (Bölüm Başkanı)</li>
+                        <li>Dr. Öğr. Üyesi Emel SOYLU (Bölüm Başkan Yardımcısı)</li>
+                        <li>Dr. Öğr. Üyesi Özgür TOKAL (Bölüm Başkan Yardımcısı)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="org-card">
+                <div class="card-header">ÇAP Koordinatörlüğü</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Dr. Öğr. Üyesi Emel SOYLU (Koordinatör)</li>
+                        <li>Doç. Dr. Selçuk ÇANKAYA</li>
+                        <li>Dr. Öğr. Üyesi Hüseyin ŞENYER</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="org-card">
+                <div class="card-header">Akademik Teşvik Komisyonu</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Doç. Dr. Selçuk ÇANKAYA (Komisyon Başkanı)</li>
+                        <li>Doç. Dr. Zafer CÖMERT</li>
+                        <li>Doç. Dr. Abdulkadir KABAKÜ</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="org-card">
+                <div class="card-header">İşletmede Mesleki Eğitim Programı Bölüm Koordinatörlüğü</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Doç. Dr. Muammer TÜRKOĞLU (Koordinatör)</li>
+                        <li>Dr. Öğr. Üyesi Hüseyin ŞENYER</li>
+                        <li>Arş. Gör. Ömer DURMUŞ</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="org-card">
+                <div class="card-header">Erasmus Değişim Programı Bölüm Koordinatörlüğü</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Dr. Öğr. Üyesi Özgür TOKAL (Koordinatör)</li>
+                        <li>Arş. Gör. Ferhat ARAT</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="org-card">
+                <div class="card-header">Muafiyet ve İntibak Komisyonu</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Doç. Dr. Abdulkadir KABAKÜ (Komisyon Başkanı)</li>
+                        <li>Doç. Dr. Selçuk ÇANKAYA</li>
+                        <li>Dr. Öğr. Üyesi Alper Talha KARADENİZ</li>
+                        <li>Arş. Gör. İlker GÜR</li>
+                        <li>Arş. Gör. Ferhancan DEMİRCAN</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="org-card">
+                <div class="card-header">Staj Komisyonu</div>
+                <div class="card-body">
+                    <ul>
+                        <li>Doç. Dr. Muammer TÜRKOĞLU (Komisyon Başkanı)</li>
+                        <li>Dr. Öğr. Üyesi Özgür TOKAL</li>
+                        <li>Dr. Öğr. Üyesi Emel SOYLU</li>
+                        <li>Arş. Gör. Ferhat ARAT</li>
+                        <li>Arş. Gör. Ferhancan DEMİRCAN</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="org-card">
+                <div class="card-header">Danışmanlıklar</div>
+                <div class="card-body">
+                    <ul>
+                        <li>1. Sınıf: Dr. Öğr. Üyesi Alper Talha KARADENİZ</li>
+                        <li>2. Sınıf: Doç. Dr. Zafer CÖMERT</li>
+                        <li>3. Sınıf: Dr. Öğr. Üyesi Özgür TOKAL</li>
+                        <li>4. Sınıf: Doç. Dr. Selçuk ÇANKAYA</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </main>
+</div>
+
+</body>
+</html>

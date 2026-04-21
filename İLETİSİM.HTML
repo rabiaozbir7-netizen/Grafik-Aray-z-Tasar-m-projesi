@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Samsun Üniversitesi - İletişim</title>
+    <style>
+        :root {
+            --samu-green: #00541A;
+            --samu-light-green: #8CCB9B; /* Gönder butonu rengi */
+            --white: #ffffff;
+            --black: #000000;
+            --border-color: #333;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* MacBook Air Konteyner */
+        .macbook-container {
+            width: 1280px;
+            height: 800px;
+            background-color: var(--white);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* --- HEADER --- */
+        .header-green {
+            background-color: var(--samu-green);
+            height: 160px;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            padding: 0 40px;
+            position: relative;
+        }
+
+        .back-btn {
+            position: absolute;
+            left: 40px;
+            top: 30px;
+            width: 30px;
+            cursor: pointer;
+        }
+
+        .logo-circle {
+            width: 100px;
+            height: 100px;
+            background-color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 60px;
+        }
+
+        .logo-circle img {
+            width: 85%;
+            height: auto;
+        }
+
+        .header-text {
+            flex: 1;
+            text-align: center;
+            padding-right: 160px; /* Logoyu dengelemek için */
+        }
+
+        .header-text h1 {
+            font-size: 22px;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .header-text p {
+            font-size: 18px;
+            margin: 5px 0 0 0;
+            text-transform: uppercase;
+        }
+
+        /* --- İÇERİK ALANI --- */
+        .main-content {
+            flex: 1;
+            display: flex;
+            padding: 40px;
+            gap: 30px;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        /* Sol Kart: Bilgiler ve Form */
+        .contact-card {
+            flex: 1;
+            border: 1.5px solid var(--black);
+            border-radius: 20px;
+            padding: 30px;
+            display: flex;
+            gap: 20px;
+            max-width: 600px;
+        }
+
+        .info-side {
+            width: 45%;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 10px;
+            font-weight: bold;
+            line-height: 1.3;
+        }
+
+        .info-icon {
+            width: 30px;
+            height: 30px;
+            border: 1px solid var(--black);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .info-icon img { width: 15px; }
+
+        /* Form Kısmı */
+        .form-side {
+            width: 55%;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 8px 15px;
+            border: 1px solid var(--black);
+            border-radius: 15px;
+            font-size: 11px;
+            outline: none;
+        }
+
+        .form-textarea {
+            width: 100%;
+            height: 100px;
+            padding: 10px 15px;
+            border: 1px solid var(--black);
+            border-radius: 15px;
+            font-size: 11px;
+            resize: none;
+            outline: none;
+        }
+
+        .send-btn {
+            background-color: var(--samu-light-green);
+            border: 1px solid var(--black);
+            padding: 10px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 12px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        /* Sağ Taraf: Harita */
+        .map-card {
+            flex: 1;
+            border: 1.5px solid var(--black);
+            border-radius: 20px;
+            overflow: hidden;
+            height: 350px; /* Görseldeki yüksekliğe göre */
+            max-width: 500px;
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            background-color: #eee;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="macbook-container">
+    
+    <header class="header-green">
+        <a href="anasayfa.html" class="back-btn">
+            <img src="O.png" style="width: 100%;">
+        </a>
+
+        <div class="logo-circle">
+            <img src="logo1.webp" alt="Samsun Üniversitesi">
+        </div>
+
+        <div class="header-text">
+            <h1>YAZILIM MÜHENDİSLİĞİ</h1>
+            <p>İLETİŞİM</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <div class="contact-card">
+            <div class="info-side">
+                <div class="info-item">
+                    <div class="info-icon"><img src="Telefon.png"></div>
+                    <div>Telefon<br>+90 (362) 313 0055<br>Dahili: -</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><img src="KONUM.png"></div>
+                    <div>Adres<br>Samsun Üniversitesi Mühendislik Fakültesi Ballıca Kampüsü, 19 Mayıs, Samsun</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><img src="POSTA.jpg"></div>
+                    <div>E-Posta<br>muhendislik@samsun.edu.tr</div>
+                </div>
+            </div>
+
+            <div class="form-side">
+                <input type="text" class="form-input" placeholder="İsim & Soyisim">
+                <input type="email" class="form-input" placeholder="E-Posta Adresi">
+                <input type="text" class="form-input" placeholder="Konu">
+                <textarea class="form-textarea" placeholder="Mesajınız"></textarea>
+                <button class="send-btn">GÖNDER</button>
+            </div>
+        </div>
+
+        <div class="map-card">
+            <div class="map-placeholder">
+                <img src="navigasyon.png" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

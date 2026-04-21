@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Samsun Üniversitesi - Amaçlar ve Hedefler</title>
+    <style>
+        :root {
+            --samu-green: #00541A;
+            --white: #ffffff;
+            --black: #000000;
+            --border-gray: #ccc;
+            --text-gray: #333;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+        }
+
+        .main-container {
+            width: 1000px;
+            background-color: var(--white);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* --- HEADER --- */
+        .header-green {
+            background-color: var(--samu-green);
+            height: 120px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            color: var(--white);
+        }
+
+        .logo-box {
+            width: 200px;
+            height: 100%;
+            border-right: 1px solid rgba(255,255,255,0.3);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-placeholder {
+            width: 85px;
+            height: 85px;
+            background-color: var(--white);
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Üst logo resmi için ayar */
+        .logo-placeholder img {
+            width: 90%; 
+            height: auto;
+        }
+
+        .header-title {
+            padding-left: 40px;
+            font-size: 22px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Geri dönüş ikonu ayarı */
+        .back-btn img {
+            position: absolute;
+            right: 30px;
+            top: 25px;
+            width: 35px; /* Geri okunun boyutu */
+            cursor: pointer;
+        }
+
+        /* --- BODY --- */
+        .page-body {
+            display: flex;
+            flex: 1;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 200px;
+            border-right: 1px solid var(--border-gray);
+            padding: 20px 0;
+        }
+
+        .nav-item {
+            padding: 12px 15px;
+            font-size: 14px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .divider {
+            height: 1px;
+            background-color: #000;
+            margin: 15px;
+        }
+
+        /* Yan Menü İkon Ayarı */
+        .icon-link {
+            padding: 10px 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 13px;
+            font-weight: bold;
+            text-decoration: none;
+            color: var(--black);
+            text-transform: uppercase;
+        }
+
+        .sidebar-icon {
+            width: 22px;  /* İkonların genişliği */
+            height: 22px; /* İkonların yüksekliği */
+            object-fit: contain;
+        }
+
+        /* İçerik */
+        .content-area {
+            flex: 1;
+            padding: 40px;
+            line-height: 1.6;
+        }
+
+        .content-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .main-list, .sub-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .main-list li, .sub-list li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 15px;
+            font-size: 14px;
+            text-align: justify;
+        }
+
+        .main-list li::before, .sub-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            font-size: 20px;
+            color: var(--black);
+        }
+    </style>
+</head>
+<body>
+
+<div class="main-container">
+    <header class="header-green">
+        <div class="logo-box">
+            <div class="logo-placeholder">
+                <img src="logo1.webp" alt="Samsun Üniversitesi"> 
+            </div>
+        </div>
+        <div class="header-title">YAZILIM MÜHENDİSLİĞİ</div>
+        <div class="back-btn">
+            <a href="anasayfa.html"><img src="O.png" alt="Geri"></a>
+        </div>
+    </header>
+
+    <div class="page-body">
+        <aside class="sidebar">
+            <div class="nav-item">Bölüm Hakkında <span>▾</span></div>
+            <div class="nav-item">Eğitim <span>▾</span></div>
+            <div class="nav-item">Personel <span>▾</span></div>
+            <div class="nav-item">İletişim</div>
+
+            <div class="divider"></div>
+
+            <a href="#" class="icon-link">
+                <img src="A.png" class="sidebar-icon"> EBYS
+            </a>
+            <a href="#" class="icon-link">
+                <img src="KISI.png" class="sidebar-icon"> OBS
+            </a>
+            <a href="#" class="icon-link">
+                <img src="KİTAP.png" class="sidebar-icon"> KÜTÜPHANE
+            </a>
+            <br>
+            <a href="#" class="icon-link">
+                <img src="POSTA.jpg" class="sidebar-icon"> E-POSTA
+            </a>
+            <a href="#" class="icon-link">
+                <img src="SANAL.png" class="sidebar-icon"> SANAL TUR
+            </a>
+            <a href="#" class="icon-link">
+                <img src="Telefon.png" class="sidebar-icon"> REHBER
+            </a>
+        </aside>
+
+        <main class="content-area">
+            <div class="content-title">AMAÇLAR VE HEDEFLER</div>
+            <ul class="main-list">
+                <li>Mezunlarımız, farklı sektörlerde güvenilir, emniyetli ve kaliteli yazılım sistemlerini; mühendislik ilkelerini ve gereksinim yönetimi, mimari tasarım, test ile doğrulama ve geçerleme, DevOps ve yazılım güvenliği gibi modern yöntemleri kullanarak, zaman ve maliyet kısıtlarını, etik ilkelere bağlılığı ve sürdürülebilirlik gereksinimlerini dikkate alıp tasarlayabilen, geliştirebilen ve sahaya başarıyla alabilen profesyoneller olur.</li>
+                <li>Mezunlarımız, yazılım ekosisteminde yazılım geliştirici, iş analisti, test ve kalite güvencesi uzmanı, DevOps mühendisi ve ürün yöneticisi gibi çeşitli rollerde etkin biçimde çalışır; disiplinlerarası ekiplerde güçlü iletişim, takım çalışması ve proje yönetimi becerileriyle sorumluluk üstlenir ve liderlik pozisyonlarına ilerler.</li>
+                <li>Mezunlarımız, gelişen teknolojilere uyum sağlayarak sürekli öğrenir; mesleki sertifikasyonlar edinme, teknik topluluklara katkı sunma, açık kaynak projelerine katkıda bulunma ve meslek içi eğitimlere düzenli katılım yoluyla yetkinliklerini sistematik biçimde günceller.</li>
+                <li>Mezunlarımız, lisansüstü eğitime devam ederek, araştırma ve geliştirme rollerinde görev alarak, bilimsel yayınlar ve patentler üreterek ya da yeni ürünler geliştirip başlangıç girişimleri kurarak yazılım mühendisliği bilgisinin gelişimine ve yenilikçi çözümlerin ticarileşmesine katkı sunar.</li>
+            </ul>
+
+            <ul class="sub-list">
+                <li>Öğrencilere temel yazılım mühendisliği konularında sağlam bir temel sağlamak ve algoritmik düşünme, programlama becerileri, veri yapıları ve algoritmalar gibi konularda yetkinlik kazandırmak.</li>
+                <li>Mühendislik disiplini içindeki genel prensipleri öğretmek ve problem çözme yeteneklerini geliştirmek.</li>
+                <li>Öğrencilere ekip içinde etkili iletişim ve iş birliği yetenekleri kazandırmak için proje tabanlı öğrenme ve grup çalışmalarına önem vermek.</li>
+                <li>Öğrencilere mühendislik mesleğinde etik kurallara uyum, toplumsal sorumluluk bilinci ve mesleki davranış standartlarına uygunluk konusunda bilinç kazandırmak.</li>
+                <li>Öğrencilere hızla değişen teknoloji ortamında sürekli öğrenmeye açık olma, kendini geliştirme ve güncel kalma becerilerini kazandırmak.</li>
+            </ul>
+        </main>
+    </div>
+</div>
+
+</body>
+</html>

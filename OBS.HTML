@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Samsun Üniversitesi - OBS Giriş Sistemi</title>
+    <style>
+        :root {
+            --samu-green: #00541A;
+            --samu-dark-green: #003d12;
+            --white: #ffffff;
+            --border-color: #ddd;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .macbook-container {
+            width: 1280px;
+            height: 800px;
+            background-color: var(--white);
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+        }
+
+        /* --- HEADER --- */
+        .header-green {
+            background-color: var(--samu-green);
+            height: 140px;
+            display: flex;
+            align-items: center;
+            padding: 0 40px;
+            position: relative;
+            color: var(--white);
+        }
+
+        .logo-circle {
+            width: 100px;
+            height: 100px;
+            background-color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .logo-circle img {
+            width: 85%;
+            object-fit: contain;
+        }
+
+        .header-title {
+            flex: 1;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-right: 100px; /* Logoyu merkeze itmek için */
+        }
+
+        .back-btn {
+            position: absolute;
+            right: 40px;
+            top: 25px;
+            width: 35px;
+            height: 35px;
+            cursor: pointer;
+        }
+
+        /* --- LOGIN CARD --- */
+        .main-content {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-card {
+            width: 420px;
+            padding: 50px 40px 40px 40px;
+            border: 1px solid var(--border-color);
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        /* Sol üstteki küçük etiket */
+        .tag-box {
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 11px;
+            border: 1px solid #ddd;
+            padding: 3px 10px;
+            border-radius: 5px;
+            color: #777;
+        }
+
+        .login-title {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 35px;
+            color: #333;
+        }
+
+        /* Input Hizalama */
+        .input-wrapper {
+            position: relative;
+            margin-bottom: 20px;
+        }
+
+        .input-icon {
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .login-input {
+            width: 100%;
+            padding: 14px 15px 14px 50px;
+            border: 1.5px solid #222;
+            border-radius: 30px;
+            box-sizing: border-box;
+            font-size: 14px;
+            outline: none;
+        }
+
+        /* Buton Hizalama */
+        .login-btn {
+            width: 100%;
+            height: 50px;
+            border: none;
+            border-radius: 30px;
+            color: var(--white);
+            font-size: 15px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center; /* İkon ve metni grup olarak ortalar */
+            gap: 12px;
+            cursor: pointer;
+            margin-bottom: 15px;
+            transition: opacity 0.2s;
+        }
+
+        .login-btn:hover { opacity: 0.9; }
+
+        .btn-student { background-color: var(--samu-green); }
+        .btn-academic { background-color: var(--samu-dark-green); }
+
+        .btn-icon-box {
+            width: 20px;
+            height: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .btn-icon-box img, .input-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="macbook-container">
+    
+    <header class="header-green">
+        <div class="logo-circle">
+            <img src="logo1.webp" alt="Samsun Üniversitesi">
+        </div>
+        <div class="header-title">ÖĞRENCİ BİLGİ SİSTEMİ</div>
+        
+        <a href="anasayfa.html" class="back-btn">
+            <img src="O.png" style="width: 100%;">
+        </a>
+    </header>
+
+    <main class="main-content">
+        <div class="login-card">
+            <div class="tag-box">Türkçe ▾</div>
+            <div class="login-title">Giriş Paneli</div>
+
+            <div class="input-wrapper">
+               
+                <input type="text" class="login-input" placeholder="Kullanıcı adı veya e-posta">
+            </div>
+
+            <button class="login-btn btn-student">
+                
+                Öğrenci Girişi
+            </button>
+
+            <button class="login-btn btn-academic">
+               
+                Akademisyen Girişi
+            </button>
+        </div>
+    </main>
+
+</div>
+
+</body>
+</html>

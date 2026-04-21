@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Samsun Üniversitesi - Kütüphane Sistemi</title>
+    <style>
+        :root {
+            --samu-green: #00541A;
+            --samu-red: #E30613;
+            --white: #ffffff;
+            --circle-dark-green: #004214;
+            --circle-mid-green: #00541A;
+            --circle-light-green: #006b21;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Times New Roman', Times, serif; /* Görseldeki serif fontu için */
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* MacBook Konteyner */
+        .macbook-container {
+            width: 1280px;
+            height: 800px;
+            background: linear-gradient(to bottom, var(--samu-green) 0%, var(--samu-green) 40%, var(--white) 70%, var(--white) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Üst Logo ve Başlık */
+        .header-top {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 40px;
+            position: relative;
+        }
+
+        .logo-box {
+            position: absolute;
+            left: 40px;
+            width: 120px;
+            height: 120px;
+            background-color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .logo-box img {
+            width: 85%;
+        }
+
+        .header-title {
+            color: var(--white);
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .back-btn {
+            position: absolute;
+            right: 40px;
+            top: 40px;
+            width: 35px;
+            cursor: pointer;
+        }
+
+        /* --- MERKEZ KART --- */
+        .library-card {
+            width: 900px;
+            background-color: var(--white);
+            margin-top: 100px;
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Arama Çubuğu */
+        .search-bar-container {
+            width: 500px;
+            position: relative;
+            margin-bottom: 60px;
+            display: flex;
+            align-items: center;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 15px 25px;
+            border: 1px solid #999;
+            border-radius: 35px;
+            font-size: 16px;
+            outline: none;
+            box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .search-btn {
+            position: absolute;
+            right: 5px;
+            background-color: var(--samu-red);
+            color: var(--white);
+            border: none;
+            padding: 10px 25px;
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* İstatistik Yuvarlakları */
+        .stats-container {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .stat-circle {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: var(--white);
+            text-align: center;
+            font-size: 14px;
+            line-height: 1.2;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Görseldeki Ton Farklılıkları */
+        .c1 { background-color: #003d12; }
+        .c2 { background-color: #004d16; }
+        .c3 { background-color: #005c1b; }
+        .c4 { background-color: #00661e; }
+        .c5 { background-color: #007523; }
+        .c6 { background-color: #008528; }
+
+        .stat-circle b {
+            font-size: 15px;
+            display: block;
+            margin-top: 2px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="macbook-container">
+    
+    <div class="header-top">
+        <div class="logo-box">
+            <img src="logo1.webp" alt="Samsun Üniversitesi">
+        </div>
+        <div class="header-title">KÜTÜPHANE</div>
+        <a href="anasayfa.html" class="back-btn">
+            <img src="O.png" style="width: 100%;">
+        </a>
+    </div>
+
+    <div class="library-card">
+        
+        <div class="search-bar-container">
+            <input type="text" class="search-input" placeholder="Ara....">
+            <button class="search-btn">
+                ARA 🔍 </button>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-circle c1">Kitap <b>46.137</b></div>
+            <div class="stat-circle c2">Tez <b>364</b></div>
+            <div class="stat-circle c3">Kitapdışı <b>31</b></div>
+            <div class="stat-circle c4">Süreli <b>29</b></div>
+            <div class="stat-circle c5">E-Kitapdışı <b>3</b></div>
+            <div class="stat-circle c6">E-Kitap <b>1</b></div>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Samsun Üniversitesi - Vizyon ve Misyon</title>
+    <style>
+        :root {
+            --samu-green: #00541A;
+            --white: #ffffff;
+            --black: #000000;
+            --border-gray: #ccc;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #222; /* MacBook çerçevesini belli etmek için dış fon */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* MacBook Air Konteyner */
+        .macbook-container {
+            width: 1280px;
+            height: 800px;
+            background-color: var(--white);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* --- HEADER --- */
+        .header-green {
+            background-color: var(--samu-green);
+            height: 140px;
+            display: flex;
+            align-items: center;
+            color: var(--white);
+            position: relative;
+        }
+
+        .logo-box {
+            width: 220px;
+            height: 100%;
+            border-right: 1px solid rgba(255,255,255,0.2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-circle {
+            width: 95px;
+            height: 95px;
+            background-color: var(--white);
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo-circle img {
+            width: 85%;
+            height: auto;
+        }
+
+        .header-title {
+            padding-left: 45px;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .back-btn {
+            position: absolute;
+            right: 40px;
+            top: 25px;
+            width: 35px;
+            cursor: pointer;
+        }
+
+        /* --- BODY --- */
+        .page-content {
+            display: flex;
+            flex: 1;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 220px;
+            border-right: 1px solid var(--border-gray);
+            padding: 25px 0;
+        }
+
+        .nav-item {
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .sidebar-divider {
+            height: 2px;
+            background-color: var(--black);
+            margin: 15px 20px;
+        }
+
+        /* İkonlu Linkler */
+        .sidebar-icon-link {
+            padding: 8px 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            text-decoration: none;
+            color: var(--black);
+            text-transform: uppercase;
+        }
+
+        .icon-square {
+            width: 25px;
+            height: 25px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .icon-square img {
+            max-width: 100%;
+            max-height: 100%;
+        }
+
+        /* Sağ İçerik Alanı */
+        .main-text-area {
+            flex: 1;
+            padding: 40px 60px;
+            color: #111;
+        }
+
+        .section-header {
+            font-size: 17px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 8px;
+        }
+
+        .paragraph {
+            font-size: 15px;
+            line-height: 1.7;
+            text-align: justify;
+            margin-bottom: 35px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="macbook-container">
+    
+    <header class="header-green">
+        <div class="logo-box">
+            <div class="logo-circle">
+                <img src="logo1.webp" alt="Samsun Üniversitesi">
+            </div>
+        </div>
+        <div class="header-title">YAZILIM MÜHENDİSLİĞİ</div>
+        
+        <a href="anasayfa.html" class="back-btn">
+            <img src="O.png" style="width: 100%;">
+        </a>
+    </header>
+
+    <div class="page-content">
+        <aside class="sidebar">
+            <div class="nav-item">Bölüm Hakkında <span>▾</span></div>
+            <div class="nav-item">Eğitim <span>▾</span></div>
+            <div class="nav-item">Personel <span>▾</span></div>
+            <div class="nav-item">İletişim</div>
+
+            <div class="sidebar-divider"></div>
+
+            <a href="#" class="sidebar-icon-link">
+                <div class="icon-square"><img src="AKADEMI.png"></div> EBYS
+            </a>
+            <a href="#" class="sidebar-icon-link">
+                <div class="icon-square"><img src="KISI.png"></div> OBS
+            </a>
+            <a href="#" class="sidebar-icon-link">
+                <div class="icon-square"><img src="KİTAP.png"></div> KÜTÜPHANE
+            </a>
+            <br>
+            <a href="#" class="sidebar-icon-link">
+                <div class="icon-square"><img src="POSTA.jpg"></div> E-POSTA
+            </a>
+            <a href="#" class="sidebar-icon-link">
+                <div class="icon-square"><img src="SANAL.png"></div> SANAL TUR
+            </a>
+            <a href="#" class="sidebar-icon-link">
+                <div class="icon-square"><img src="Telefon.png"></div> REHBER
+            </a>
+        </aside>
+
+        <main class="main-text-area">
+            
+            <div class="section-header">VİZYON</div>
+            <div class="paragraph">
+                Yazılım Mühendisliği Bölümü, ülkemizin ve dünyanın mühendislik ihtiyaçları doğrultusunda ulusal ve uluslararası düzeyde lisans ve lisansüstü eğitim-öğretim veren, güncel bilimsel araştırmalar yapan, literatüre ve teknolojik gelişmelere katkıda bulunan, alanında söz sahibi, öncü, mezunları tercih edilen bir bölüm olma özelliğini sürdürme vizyonuna sahip bir bölümdür.
+            </div>
+
+            <div class="section-header">MİSYON</div>
+            <div class="paragraph">
+                Yazılım Mühendisliği Bölümü, fakültemizin, eğitim-öğretim ile ilgili programları, öğretim üyesi ve laboratuvar imkânları ile birlikte üniversitemizi, ilimizi ve ülkemizi en iyi şekilde temsil eden, karmaşık mühendislik problemlerini tanımlayıp çözümleyebilen, analitik düşünme yeteneğine sahip, teknik ve yönetimsel beceriler kazandırmayı; böylelikle, mezunların bilgisayar yazılım sistemlerinin tasarım, geliştirme, uygulama, işletme ve bakımı konularında kariyer yapabilmelerini ve ileri düzeydeki çalışmaları takip edebilmeleri için yeterli altyapıya sahip olmalarını, mesleki ve etik sorumluluk anlayışına sahip, takım arkadaşları ile uyum içerisinde çalışabilen, kendine güvenen, girişimci, araştıran, teknolojik gelişmelere açık, ülkesine ve insanlığa yararlı, bireyler yetiştirme misyonuna sahip bir bölümdür.
+            </div>
+
+        </main>
+    </div>
+</div>
+
+</body>
+</html>
